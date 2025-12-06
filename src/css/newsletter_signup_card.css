@@ -1,0 +1,24 @@
+.newsletter-signup-card {
+  display: flex;
+  display: none;
+  flex-flow: column wrap;
+  gap: var(--space-2);
+}
+
+.newsletter-signup-card article {
+  display: flex;
+  flex-flow: column wrap;
+  gap: var(--space-1);
+  padding: var(--space-1);
+}
+
+.newsletter-signup-card li {
+  margin-block: var(--space-1);
+}
+
+.newsletter-signup-card form {
+  display: flex;
+  flex-flow: column wrap;
+  gap: var(--space-1);
+  padding: var(--space-1);
+}

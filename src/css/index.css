@@ -1,0 +1,27 @@
+@import url("./reset.css");
+@import url("./confirmation_toast.css");
+@import url("./newsletter_signup_card.css");
+
+:root {
+  --space-1: 1em;
+  --space-2: 2em;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+[aria-hidden="true"] {
+  visibility: hidden;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
