@@ -17,8 +17,8 @@
     <script type="module" src="./index.ts"></script>
   </head>
   <body>
-    <template id="newsletter_signup_card">
-      <section class="newsletter-signup-card">
+    <template id="newsletterSignupCard">
+      <section id="{{id}}" class="newsletter-signup-card">
         <picture>
           <source
             media="(width >= 1440px)"
@@ -44,21 +44,25 @@
           </ul>
         </article>
 
-        <form action="#" method="post" novalidate>
-          <label for="{{email}}"> Email address </label>
-          <input
-            id="{{email}}"
-            type="email"
-            name="email"
-            placeholder="email@company.com"
-          />
+        <form id="{{form}}" action="#" method="post" novalidate>
+          <fieldset>
+            <label for="{{email}}"> Email address </label>
+            <span id="{{emailTooltip}}" role="tooltip"></span>
+            <input
+              id="{{email}}"
+              type="email"
+              name="email"
+              placeholder="email@company.com"
+              aria-describedby="{{emailTooltip}}"
+            />
+          </fieldset>
           <button type="submit">Subscribe to monthly newsletter</button>
         </form>
       </section>
     </template>
 
-    <template id="confirmation_toast">
-      <section class="confirmation-toast">
+    <template id="confirmationToast">
+      <section id="{{id}}" class="confirmation-toast">
         <img src="../public/images/icon-success.svg" alt="icon-success" />
 
         <h1>Thanks for subscribing!</h1>
@@ -69,7 +73,7 @@
           and click the button inside to confirm your subscription.
         </p>
 
-        <button type="button">Dismiss message</button>
+        <button id="{{button}}" type="button">Dismiss message</button>
       </section>
     </template>
 

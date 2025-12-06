@@ -1,6 +1,5 @@
 .newsletter-signup-card {
   display: flex;
-  display: none;
   flex-flow: column wrap;
   gap: var(--space-2);
 }
@@ -21,4 +20,14 @@
   flex-flow: column wrap;
   gap: var(--space-1);
   padding: var(--space-1);
+}
+
+.newsletter-signup-card fieldset {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.newsletter-signup-card input {
+  flex-basis: 100%;
 }

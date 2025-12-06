@@ -18,3 +18,8 @@ ul,
 ol {
   list-style: none;
 }
+
+fieldset {
+  display: block;
+  border: 0;
+}
