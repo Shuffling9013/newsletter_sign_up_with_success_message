@@ -53,12 +53,14 @@ body {
   line-height: var(--line-height);
   font-family: var(--font-family);
   color: var(--blue-800);
+  background-color: var(--blue-700);
 }
 
 main {
   display: flex;
   justify-content: center;
   align-items: start;
+  flex-wrap: wrap;
   height: 100%;
 }
 
@@ -90,4 +92,11 @@ button {
   width: 0;
   height: 0;
   overflow: hidden;
+}
+
+@media (width >= 768px) {
+  /* should base on height instead */
+  main {
+    align-items: center;
+  }
 }

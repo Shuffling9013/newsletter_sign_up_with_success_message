@@ -1,7 +1,10 @@
 .newsletter-signup-card {
-  display: flex;
-  flex-direction: column;
+  display: grid;
   gap: var(--space-3);
+  padding-block-end: var(--space-3);
+  border-radius: var(--space-1);
+  overflow: hidden;
+  background-color: var(--white);
 }
 
 .newsletter-signup-card :is(picture, img) {
@@ -62,4 +65,21 @@
 .newsletter-signup-card [role="tooltip"] {
   font: var(--font-4);
   color: var(--red);
+}
+
+@media (width >= 1440px) {
+  .newsletter-signup-card {
+    grid-template:
+      ". a1"
+      ". a1";
+    padding: var(--space-2);
+  }
+
+  .newsletter-signup-card picture {
+    grid-area: a1;
+  }
+
+  .newsletter-signup-card article {
+    align-self: end;
+  }
 }
