@@ -23,3 +23,9 @@ fieldset {
   display: block;
   border: 0;
 }
+
+input,
+button {
+  outline: none;
+  cursor: pointer;
+}

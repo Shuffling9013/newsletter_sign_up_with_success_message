@@ -84,8 +84,16 @@ button {
   background-color: var(--blue-800);
 }
 
+button:focus {
+  box-shadow: 0 0 0 0.125em var(--red);
+}
+
+button:hover {
+  background-image: linear-gradient(to right, #ff527b, #ff6a3a);
+}
+
 [aria-hidden="false"] {
-  transition: 1.5s;
+  transition: 1.25s;
 }
 
 [aria-hidden="true"] {
