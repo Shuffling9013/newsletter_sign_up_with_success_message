@@ -18,4 +18,9 @@ Users should be able to:
 
 ### Links
 
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Live Site URL: [newsletter_sign_up_with_success_message](https://shuffling9013.github.io/newsletter_sign_up_with_success_message/)
+
+### Screenshots
+
+![desktop](screenshots/desktop.jpg)
+![mobile](screenshots/mobile.jpg)
