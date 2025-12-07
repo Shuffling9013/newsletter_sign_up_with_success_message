@@ -2,9 +2,44 @@
 @import url("./confirmation_toast.css");
 @import url("./newsletter_signup_card.css");
 
+@font-face {
+  font-family: Roboto;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../../public/fonts/Roboto-Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: Roboto;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../public/fonts/Roboto-Regular.ttf") format("truetype");
+}
+
 :root {
-  --space-1: 1em;
-  --space-2: 2em;
+  --linear-scale: clamp(0px, (100vw - 375px) / (1440 - 375), 1px);
+
+  /* typography */
+  --font-size: calc(16px + 4 * var(--linear-scale));
+  --line-height: 1.5;
+  --line-height-heading: 1.1;
+  --font-family: roboto, arial, helvetica, sans-serif;
+  --font-1: 700 2.625em / var(--line-height-heading) var(--font-family);
+  --font-2: 400 1em / var(--line-height) var(--font-family);
+  --font-3: 700 1em / var(--line-height) var(--font-family);
+  --font-4: 700 0.875em / var(--line-height) var(--font-family);
+
+  /* palette */
+  --red: hsl(4deg 100% 67%);
+  --blue-800: hsl(234deg 29% 20%);
+  --blue-700: hsl(235deg 18% 26%);
+  --grey: hsl(0deg 0% 58%);
+  --white: hsl(0deg 0% 100%);
+
+  /* layout spacing */
+  --space-1: 0.875em;
+  --space-2: 1.375em;
+  --space-3: 2.125em;
 }
 
 html,
@@ -12,15 +47,46 @@ body {
   height: 100%;
 }
 
+body {
+  font-weight: 400;
+  font-size: var(--font-size);
+  line-height: var(--line-height);
+  font-family: var(--font-family);
+  color: var(--blue-800);
+}
+
 main {
   display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: start;
   height: 100%;
+}
+
+h1 {
+  font: var(--font-1);
+  color: var(--blue-800);
+}
+
+p,
+li {
+  font: var(--font-2);
+  color: var(--blue-700);
+}
+
+button {
+  padding: var(--space-1) var(--space-2);
+  border: none;
+  border-radius: 0.5em;
+  font: var(--font-3);
+  color: var(--white);
+  background-color: var(--blue-800);
 }
 
 [aria-hidden="true"] {
   visibility: hidden;
+  padding: 0;
+  margin: 0;
+  border: 0;
   width: 0;
   height: 0;
   overflow: hidden;
