@@ -44,6 +44,10 @@ form.addEventListener("submit", (e) => {
   } else {
     emailTooltip.textContent = message;
     emailTooltip.ariaHidden = "false";
+
+    /* restart tooltip animation */
+    emailTooltip.style.animationName = "null";
+    setTimeout(() => (emailTooltip.style.animationName = ""));
   }
 });
 

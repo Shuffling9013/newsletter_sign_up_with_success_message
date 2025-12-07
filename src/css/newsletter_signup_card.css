@@ -1,3 +1,13 @@
+@keyframes shaking {
+  25% {
+    transform: translate(-10%);
+  }
+
+  75% {
+    transform: translate(10%);
+  }
+}
+
 .newsletter-signup-card {
   display: grid;
   gap: var(--space-3);
@@ -63,6 +73,7 @@
 }
 
 .newsletter-signup-card [role="tooltip"] {
+  animation: 0.25s shaking linear 2;
   font: var(--font-4);
   color: var(--red);
 }

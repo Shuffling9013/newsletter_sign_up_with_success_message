@@ -84,6 +84,10 @@ button {
   background-color: var(--blue-800);
 }
 
+[aria-hidden="false"] {
+  transition: 1.5s;
+}
+
 [aria-hidden="true"] {
   visibility: hidden;
   padding: 0;
@@ -91,6 +95,7 @@ button {
   border: 0;
   width: 0;
   height: 0;
+  opacity: 0;
   overflow: hidden;
 }
 

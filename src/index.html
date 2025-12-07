@@ -47,7 +47,11 @@
         <form id="{{form}}" action="#" method="post" novalidate>
           <fieldset>
             <label for="{{email}}"> Email address </label>
-            <span id="{{emailTooltip}}" role="tooltip"></span>
+            <span
+              id="{{emailTooltip}}"
+              role="tooltip"
+              aria-hidden="true"
+            ></span>
             <input
               id="{{email}}"
               type="email"
